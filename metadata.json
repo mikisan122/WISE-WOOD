@@ -1,0 +1,6 @@
+{
+  "name": "Wise Wood",
+  "description": "Estudio de arquitectura y diseño de carpintería premium enfocado en la simplicidad, elegancia y soluciones de alta calidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
