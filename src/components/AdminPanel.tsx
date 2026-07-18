@@ -166,12 +166,12 @@ export default function AdminPanel({ isOpen, onClose }: AdminPanelProps) {
 
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault();
-    if (password === '1234' || password.toLowerCase() === 'admin') {
+    if (password === 'olivergmsa12345678') {
       setIsAuthenticated(true);
       setPasswordError('');
       showNotification('Sesión iniciada correctamente', 'success');
     } else {
-      setPasswordError('Contraseña incorrecta. Pista: es "1234" o "admin"');
+      setPasswordError('Contraseña incorrecta.');
     }
   };
 
@@ -503,7 +503,7 @@ export default function AdminPanel({ isOpen, onClose }: AdminPanelProps) {
                       type="password"
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
-                      placeholder="Contraseña (pista: 1234 o admin)"
+                      placeholder="Contraseña de acceso"
                       className="w-full bg-white/5 border border-white/15 px-4 py-3 rounded-xs text-sm text-brand-white focus:outline-none focus:border-brand-accent transition-colors"
                     />
                     {passwordError && (
